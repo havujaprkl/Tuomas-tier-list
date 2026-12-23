@@ -16,4 +16,4 @@ jobs:
       - run: pip install yfinance requests
       - env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: python raportti.py.
+        run: python raportti.py
